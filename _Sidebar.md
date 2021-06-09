@@ -1,0 +1,1 @@
+[How to use](https://github.com/kapasifulop/Focus/wiki/Usage)
