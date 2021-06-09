@@ -1,4 +1,3 @@
-[Back](https://github.com/kapasifulop/Focus/wiki)
 # How to use:
 1. Select a mode  
 ![gui](https://github.com/kapasifulop/Focus/blob/main/imgs/6.png?raw=true)
@@ -11,3 +10,5 @@
 ***
 
 ![gif](https://github.com/kapasifulop/Focus/blob/main/imgs/anim1.gif?raw=true)
+
+[Back](https://github.com/kapasifulop/Focus/wiki)
